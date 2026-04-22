@@ -1,31 +1,46 @@
+import Navbar from "@/components/Navbar";
+import Services from "@/components/Services";
+import ContactButton from "@/components/ContactButton";
+
 export default function Home() {
   return (
-    <main className="flex min-h-screen flex-col items-center justify-center bg-black text-white p-6">
+    <main className="bg-white text-slate-900">
+
+      {/* Navbar */}
+      <Navbar />
+
       {/* Hero Section */}
-      <div className="text-center">
-        <h1 className="text-5xl md:text-7xl font-extrabold bg-gradient-to-r from-blue-400 to-emerald-400 bg-clip-text text-transparent">
-          Scenery Tech
+      <section className="min-h-screen flex flex-col items-center justify-center text-center px-6 pt-24">
+        <h1 className="text-5xl md:text-7xl font-extrabold tracking-tight">
+          <span className="bg-gradient-to-r from-blue-600 to-emerald-500 bg-clip-text text-transparent">
+            Scenery Tech
+          </span>
         </h1>
-        <p className="mt-4 text-xl text-slate-400 max-w-2xl">
-          We build the digital infrastructure for the next generation. 
-          Innovation meets aesthetic.
+
+        <p className="mt-6 text-lg md:text-xl text-slate-600 max-w-xl mx-auto">
+          We build, automate, and scale modern tech systems — from infrastructure to intelligent software.
         </p>
-        
-        <div className="mt-10 flex gap-4 justify-center">
-          <button className="px-8 py-3 bg-blue-600 hover:bg-blue-500 rounded-full font-bold transition">
-            View Projects
+
+        <div className="mt-10 flex flex-wrap gap-4 justify-center">
+          <button className="px-8 py-3 bg-blue-600 text-white hover:bg-blue-500 rounded-full font-semibold transition shadow-lg shadow-blue-500/20">
+            View Services
           </button>
-          <button className="px-8 py-3 border border-slate-700 hover:bg-slate-900 rounded-full font-bold transition">
-            Contact Us
-          </button>
+
+          <ContactButton />
         </div>
+      </section>
+
+      {/* Services Section */}
+      <Services />
+
+      {/* Footer / Status */}
+      <div className="text-center py-10 text-sm text-slate-500">
+        <span className="inline-flex items-center gap-2">
+          <span className="w-2 h-2 bg-emerald-500 rounded-full animate-pulse"></span>
+          Systems Operational
+        </span>
       </div>
 
-      {/* Status Indicator */}
-      <div className="absolute bottom-10 flex items-center gap-2 text-sm text-slate-500">
-        <span className="w-2 h-2 bg-emerald-500 rounded-full animate-pulse"></span>
-        Systems Operational
-      </div>
     </main>
   );
 }
