@@ -13,7 +13,7 @@ export default function Home() {
       <section className="min-h-screen flex flex-col items-center justify-center text-center px-6 pt-24">
         <h1 className="text-5xl md:text-7xl font-extrabold tracking-tight">
           <span className="bg-gradient-to-r from-blue-600 to-emerald-500 bg-clip-text text-transparent">
-            Scenery Tech
+            SCENERY TECH
           </span>
         </h1>
 

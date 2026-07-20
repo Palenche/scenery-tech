@@ -24,7 +24,7 @@ export default function Services() {
           effect={'coverflow'}
           grabCursor={true}
           centeredSlides={true}
-          loop={true}
+          loop={false}
           slidesPerView={'auto'}
           speed={600} // Smoother transition speed
           coverflowEffect={{
