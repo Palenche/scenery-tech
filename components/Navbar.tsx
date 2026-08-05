@@ -15,7 +15,7 @@ export default function Navbar() {
       initial={{ y: -80, opacity: 0 }} 
       animate={{ y: 0, opacity: 1 }} 
       transition={{ duration: 0.6 }} 
-      className="fixed top-0 left-0 w-full z-50 backdrop-blur-md bg-white/80 border-b border-slate-200/80 shadow-sm"
+      className="fixed top-0 left-0 w-full z-50 backdrop-blur-md bg-white/90 border-b border-slate-200/80 shadow-sm"
     >
       <div className="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
         {/* LOGO */}
@@ -25,29 +25,32 @@ export default function Navbar() {
 
         {/* NAVIGATION LINKS */}
         <div className="hidden md:flex gap-8 text-slate-600 font-semibold text-sm">
-          <button 
-            onClick={() => scrollToSection("services")} 
+          <Link 
+           href="/#services" 
             className="hover:text-[#3a4075] transition-colors"
           >
             Services
-          </button>
-          <button 
-            onClick={() => scrollToSection("about")} 
-            className="hover:text-[#3a4075] transition-colors"
+          </Link>
+
+          {/* 👈 REPLACED HERE: Swapped the old "About" button with the new "Why Us" Link */}
+          <Link 
+            href="/why-us" 
+            className="hover:text-emerald-500 hover:text-[#3a4075] transition-colors"
           >
-            About
-          </button>
+            Why Us
+          </Link>
+
           <Link href="/contact" className="hover:text-[#3a4075] transition-colors">
             Contact
           </Link>
         </div>
 
-        {/* CTA BUTTON */}
+        {/* Book Technician BUTTON */}
         <Link 
           href="/contact" 
           className="px-5 py-2.5 bg-[#3a4075] text-white font-medium text-sm rounded-full hover:bg-slate-800 transition-all shadow-md shadow-[#3a4075]/20"
         >
-          Get Started
+          Book Technician
         </Link>
       </div>
     </motion.nav>
