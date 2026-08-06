@@ -70,7 +70,7 @@ export default function Services() {
           </p>
           
           <div 
-            href="/services" 
+             
             className="inline-block px-5 py-2 text-xs md:text-sm font-semibold text-emerald-400 border border-emerald-500/30 rounded-full hover:bg-emerald-500/10 transition-all"
           >
             All Services
