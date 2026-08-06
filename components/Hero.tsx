@@ -96,7 +96,7 @@ export default function Hero() {
           
           {/* Primary CTA */}
           <a
-            href="#services"
+            href="/contact"
             className="w-full sm:w-auto px-8 py-3.5 border-2 border-[#3a4075] text-[#3a4075] hover:bg-[#3a4075] hover:text-white rounded-full font-semibold transition-all text-center"
           >
             Book A Technician
@@ -104,7 +104,7 @@ export default function Hero() {
 
           {/* Secondary CTA */}
           <Link
-            href="/contact"
+            href="#services"
             className="w-full sm:w-auto px-8 py-3.5 border-2 border-[#3a4075] text-[#3a4075] hover:bg-[#3a4075] hover:text-white rounded-full font-semibold transition-all text-center"
           >
             View Our Services

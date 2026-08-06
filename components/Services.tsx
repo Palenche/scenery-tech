@@ -69,12 +69,12 @@ export default function Services() {
             Reliable tech solutions tailored for homes, small businesses, and enterprise setups across JHB & PTA.
           </p>
           
-          <Link 
+          <div 
             href="/services" 
             className="inline-block px-5 py-2 text-xs md:text-sm font-semibold text-emerald-400 border border-emerald-500/30 rounded-full hover:bg-emerald-500/10 transition-all"
           >
-            Explore All Services →
-          </Link>
+            All Services
+          </div>
         </div>
 
         {/* Swiper Slider */}
