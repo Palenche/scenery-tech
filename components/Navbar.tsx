@@ -1,6 +1,8 @@
 "use client";
 import { motion } from "framer-motion";
 import Link from "next/link";
+// 👈 ADDED: Import Next.js Image component for optimal performance and sizing
+import Image from "next/image";
 
 export default function Navbar() {
   const scrollToSection = (id: string) => {
@@ -18,21 +20,29 @@ export default function Navbar() {
       className="fixed top-0 left-0 w-full z-50 backdrop-blur-md bg-white/90 border-b border-slate-200/80 shadow-sm"
     >
       <div className="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
-        {/* LOGO */}
-        <Link href="/" className="text-xl font-extrabold text-slate-900 tracking-tight">
-          <span className="text-[#3a4075]">SCENERY TECH</span>
+        {/* ============================================================ */}
+        {/* 👈 REPLACED: Swapped "SCENERY TECH" text logo with <Image /> */}
+        {/* ============================================================ */}
+        <Link href="/" className="flex items-center hover:opacity-80 transition-opacity">
+          <Image
+            src="/GeekLogo.png"
+            alt="Geek With Tech Logo"
+            width={150}
+            height={90}
+            className="h-14 w-auto object-contain"
+            priority
+          />
         </Link>
 
         {/* NAVIGATION LINKS */}
         <div className="hidden md:flex gap-8 text-slate-600 font-semibold text-sm">
           <Link 
-           href="/#services" 
+            href="/#services" 
             className="hover:text-[#3a4075] transition-colors"
           >
             Services
           </Link>
 
-          {/* 👈 REPLACED HERE: Swapped the old "About" button with the new "Why Us" Link */}
           <Link 
             href="/why-us" 
             className="hover:text-emerald-500 hover:text-[#3a4075] transition-colors"

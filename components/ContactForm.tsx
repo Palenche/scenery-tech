@@ -99,7 +99,7 @@ export default function ContactForm() {
                   <div>
                     <p className="text-xs text-slate-400 uppercase font-bold tracking-wider">Email</p>
                     <a href="mailto:hello@scenerytech.co.za" className="text-lg font-semibold hover:text-emerald-400 transition-colors">
-                      hello@scenerytech.co.za
+                      sibandamojalefa@mail.com
                     </a>
                   </div>
                 </div>
